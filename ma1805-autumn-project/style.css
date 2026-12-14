@@ -1,0 +1,86 @@
+body {
+  background-image: url("assets/t&j-chase.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+.Play {
+
+  text-decoration: none;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 10rem;
+  position: relative;
+  /* positioned relative to its normal position */
+  left: 140px;
+  top: 505px;
+
+}
+
+/* play button */
+
+a:link {
+
+  text-decoration: none;
+  color: black;
+
+}
+
+a:active {
+
+  text-decoration: none;
+  color: black;
+
+}
+
+a:visited {
+
+  text-decoration: none;
+  color: black;
+
+}
+
+/* changes color for better player interactivity */
+a:hover {
+
+  text-decoration: none;
+  color: yellow;
+
+}
+
+/* how to play: 
+
+text deco: no border
+flex: makes styling container easier, flexible sizing to fit space
+margin-left: how much the text stretches/compresses towards the right 
+margin-top: how far the text appears towards the top
+
+*/
+
+.container {
+
+  color: slateblue;
+  text-decoration: none;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 2rem;
+  display: flex;
+  flex-direction: column;
+  margin-left: 62%;
+  margin-top: -11%;
+
+}
+
+/* separate div classes to change colour for dramatic effect */
+
+.or-else {
+
+  color: yellow;
+  text-decoration: none;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: 2rem;
+  display: flex;
+  flex-direction: column;
+  margin-left: 62%;
+  margin-top: 5%;
+
+}
